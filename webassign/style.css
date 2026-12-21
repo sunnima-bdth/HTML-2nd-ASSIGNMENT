@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 10px;
+    background-color: #e9eef5;
+    color: #333333;
+}
+
+header {
+    background-color: #203e60;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #42658a;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+}
+
+h1, h2, h3 {
+    color: #203e60;
+}
+
+#about img {
+    border-radius: 5px;
+    width: 200px;
+    height:200px;
+}
+
+#education table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#education th {
+    background-color: #203e60;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+#education td {
+    padding: 12px;
+    border: 1px solid #cccccc;
+}
+
+#education tr:nth-child(even) {
+    background-color: #f2f4f7;
+}
+
+#education tbody tr:hover {
+    background-color: #dce6f1;
+}
+
+.interest-container {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.interest-box {
+    flex: 1;
+    min-width: 0;
+}
+
+.interest-box h3 {
+    color: #203e60;
+}
+
+form {
+    width: 100%;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+}
+
+fieldset label {
+    display: inline-block;
+    margin: 0 8px 0 0;
+}
+
+button {
+    background-color: #203e60;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+button:hover {
+    background-color: #42658a;
+}
+
+footer {
+    background-color: #d5e0ef;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #203e60;
+}
